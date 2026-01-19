@@ -1,0 +1,3 @@
+Marek;Luszkiewicz;37;2001-05-12
+Dorota;Wellmeister;64;1992-10-01
+Józef;Waterllo;12;1291-10-01
